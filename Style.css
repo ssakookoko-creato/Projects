@@ -1,0 +1,612 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: none;
+
+   
+}
+.container{
+    width: 100%;
+    margin: 0;
+    position: relative;
+}
+.current{
+    color: rgb(120, 15, 15);
+}
+
+.ad{    
+     background-color:rgb(0, 0, 0) ;
+    color: rgb(194, 135, 135);
+    height: 20px;
+    text-align: center;
+    
+}
+.head{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content:space-between;
+    align-items:center;  
+    background-color: rgb(49, 6, 6);
+
+   /* background-image: url(../img/hhhhhhhhh.jpg); */
+    background-repeat: no-repeat;
+    background-size: cover;
+     background-color:rgb(0, 0, 0) ;
+    
+    
+}
+.heading{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content:space-between;
+    align-items:center;  
+    font-family: ;
+    height: ;
+    
+}
+.heading img{
+    padding-left: 30px;
+}
+.icon{
+    font-size: 25px;
+    display:flex;
+   justify-content: center;
+    align-items: center;
+   flex-direction: row;
+   padding-right: 70px;
+   color: rgb(179, 158, 158);
+   transition: transform 2s;
+}
+.icon :hover{
+    
+    transform: scale(1.2);
+}
+
+ .heading i{
+    padding-left: 0;
+   margin-left: 0 ;
+
+}
+.fa-user{
+    margin-right: 70%;
+} 
+.nav{
+     background-color:rgb(0, 0, 0) ;
+    height: 40px;
+    width: 100%;
+
+    
+
+    
+   
+}
+ul{
+ padding-left: 33%;
+ padding-right: 30%;
+}
+ul li{
+    display: inline-block;
+
+    margin-top: 4px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    font-family:tahoma;
+}
+ul li a{
+    text-decoration: none;
+    padding: 10px;
+    justify-content: center;
+    align-items: center;
+    color: rgb(188, 134, 134); 
+    text-align: center;
+    font-family:Corbel;
+    font-size: 20px;
+    transition: color 0.5s, text-decoration 2s;
+    
+}
+ul li a:hover{
+    color: rgb(120, 15, 15);
+   
+    
+}
+.background{
+   
+    background-image: url(../img/back.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 500px;
+    font-family:Bigelow Rules;
+    color: rgb(92, 13, 13);
+    text-shadow: 5px 5px 10px rgba(0, 0, 0, 0.8);
+    font-size: 70px;
+    text-align: center;
+    
+ 
+    
+}
+.background h1{
+    padding-top: 50px;
+    transition: transform 2s;
+   
+}
+.background button{
+    background-color: rgba(255, 255, 255, 0.1);
+    color: rgb(255, 190, 190);
+    padding: 20px 50px;
+    border: none;
+    transition: background-color 2s,border-radius 2s,color 2s;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.6);
+    
+
+}
+.background button:hover{
+    background-color: rgba(255, 255, 255, 0.4);
+    color: black;
+    border-radius: 40px;
+    
+}
+.background h1:hover{
+           
+}
+.back{
+    width: auto;
+    height: 100%;
+    background-color:rgb(10, 9, 9) ;
+}
+t h1{
+    text-align: center;
+    font-family:Corbel;
+    padding-top: 50px;
+    padding-bottom: 5px;
+    font-size: 45px;
+    color:  rgb(120, 15, 15);
+}
+t h4{
+    color: rgb(105, 104, 104);
+    text-align: center;
+    font-family:Corbel;
+    padding-top: 5px;
+    padding-bottom: 45px;
+}
+
+.cards{
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+       font-family:Corbel; 
+    
+}
+.a{
+    background-size: cover;
+    background-image: url(../img/painting.jpg);
+    border-radius: 15px;
+   margin:15px;
+   height: 240px;
+   width: 270px;
+   box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5);
+   display: flex;
+   flex-wrap: wrap;
+   align-items: center;
+   justify-content: center;
+}
+.b{
+    background-image: url(../img/drawing.jpg);
+    background-size: cover;
+    border-radius: 15px;
+    margin: 15px;
+    height: 240px;
+    width: 270px;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5);
+    display: flex;
+   flex-wrap: wrap;
+   align-items: center;
+   justify-content: center;
+}
+.c{
+    background-image: url(../img/calligraphy.jpg);
+    background-size:cover;
+    border-radius: 15px;
+    margin:15px;
+    height: 240px;
+    width: 270px;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5);
+    display: flex;
+   flex-wrap: wrap;
+   align-items: center;
+   justify-content: center;
+}
+.d{
+    background-image: url(../img/3d\ art.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 15px;
+    margin: 15px;
+    height: 240px;
+    width: 270px;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5);
+    display: flex;
+   flex-wrap: wrap;
+   align-items: center;
+   justify-content: center;
+}
+.aa{
+    height: 200px;
+    width: 200px;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur;
+    border-radius: 40px;
+    text-align: center;
+    justify-content: center;
+    padding: auto;
+    text-shadow:  5px 5px 10px rgba(255, 255, 255, 0.6);
+     box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5);
+      transition: transform 2s, background 2s, border 2s;
+
+}
+.aa:hover{
+    transform: scale(1.1);
+    background: rgba(255, 255, 255, 0.5);
+    border: 1px solid grey;
+}
+.cards h1{
+    text-align: center;
+    font-family:Corbel;
+    padding-top: 30px;
+    padding-bottom: 5px;
+font-size: 40px;
+    color:  rgb(0, 0, 0);
+}
+.cards p{
+    color:  rgb(67, 7, 7);
+    text-shadow:  5px 5px 10px rgba(0, 0, 0, 0.4);
+}
+.cards button{
+     background-color: rgba(255, 255, 255, 0.1);
+    color: rgb(30, 9, 9);
+    padding: 10px 30px;
+    border: none;
+    transition: background-color 2s,border-radius 2s,color 2s;
+     box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.6);
+     border: rgb(124, 124, 124) 1px solid;
+}
+.cards button:hover{
+    background-color: rgba(255, 255, 255, 0.4);
+    color: black;
+    border-radius: 40px;
+}
+.bb{
+    height: 200px;
+    width: 200px;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur;
+    border-radius: 40px;
+    text-align: center;
+    justify-content: center;
+    padding: auto;
+    text-shadow:  5px 5px 10px rgba(255, 255, 255, 0.4);
+     box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5);
+     transition: transform 2s, background 2s, border 2s;
+}
+.bb:hover{
+    transform: scale(1.1);
+    background: rgba(255, 255, 255, 0.5);
+    border: 1px solid grey;
+}
+.cc{
+    height: 200px;
+    width: 200px;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur;
+    border-radius: 40px;
+    text-align: center;
+    justify-content: center;
+    padding: auto;
+    text-shadow:  5px 5px 10px rgba(0, 0, 0, 0.2);
+     box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5);
+      transition: transform 2s, background 2s, border 2s;
+}
+.cc:hover{
+    transform: scale(1.1);
+    background: rgba(255, 255, 255, 0.5);
+    border: 1px solid grey;
+}
+.dd{
+    height: 200px;
+    width: 200px;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur;
+    border-radius: 40px;
+    text-align: center;
+    justify-content: center;
+    padding: auto;
+    text-shadow:  5px 5px 10px rgba(0, 0, 0, 0.2);
+     box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5);
+      transition: transform 2s, background 2s, border 2s;
+}
+.dd:hover{
+    transform: scale(1.1);
+    background: rgba(255, 255, 255, 0.5);
+    border: 1px solid grey;
+}
+.box{
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+     font-family:Corbel; 
+    
+    
+}
+.box h1{
+    text-align: center;
+    font-family:Corbel;
+    padding-top: 30px;
+    padding-bottom: 5px;
+font-size: 40px;
+    color:  rgb(0, 0, 0);
+}
+.box p{
+    color:  rgb(67, 7, 7);
+    text-shadow:  5px 5px 10px rgba(0, 0, 0, 0.4);
+}
+.box button{
+     background-color: rgba(255, 255, 255, 0.1);
+    color: rgb(30, 9, 9);
+    padding: 15px 40px;
+    border: none;
+    transition: background-color 2s,border-radius 2s,color 2s;
+     box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.6);
+     border: rgb(124, 124, 124) 1px solid;
+}
+.box button:hover{
+    background-color: rgba(255, 255, 255, 0.4);
+    color: black;
+    border-radius: 40px;
+}
+.card{
+    background-image: url(../img/custom.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 15px;
+    margin: 15px;
+    height: 250px;
+    width: 900px;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5); 
+    display: flex;
+   flex-wrap: wrap;
+   align-items: center;
+   justify-content: center;
+ 
+}
+.ccc{
+    height: 200px;
+    width: 800px;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur;
+    border-radius: 40px;
+    text-align: center;
+    justify-content: center;
+    padding: auto;
+    text-shadow:  5px 5px 10px rgba(255, 255, 255, 0.6);
+     box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5);
+      transition: transform 2s, background 2s, border 2s;
+
+}
+.ccc:hover{
+    transform: scale(1.1);
+    background: rgba(255, 255, 255, 0.5);
+    border: 1px solid grey;
+}
+.products{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    padding: 50px 100px;
+    justify-content: center;
+      font-family:Corbel; 
+      color: rgb(255, 211, 211);
+}
+.e{
+    width: 270px;
+    height: 400px;
+    border-radius: 30px;
+    border: rgb(66, 6, 6) solid 1px;
+    margin: 20px 35px;
+   
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5);
+    background-image: url(../img/crd.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+    overflow: hidden;
+}
+.products img{
+   /* margin: 6px 25px; */
+}
+.info{
+   position: relative;
+     top: 15px;
+     margin: 5px;
+}
+.info button{
+     background-color: rgba(255, 255, 255, 0.1);
+    color: rgb(252, 185, 185);
+    padding: 15px 40px;
+    border: none;
+    transition: background-color 2s,border-radius 2s,color 2s;
+     box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.6);
+     border: rgb(124, 124, 124) 1px solid;
+     position: relative;
+     top: 15px;
+}  
+.info button:hover{
+   background-color: black;
+    color: rgb(255, 255, 255);
+    border-radius: 40px;
+}   
+.f{
+    width: 270px;
+    height: 400px;
+    border-radius: 30px;
+   border: rgb(66, 6, 6) solid 1px;
+    margin: 20px 35px;
+    background-image: url(../img/crd.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    overflow: hidden;
+}
+.g{
+    width: 270px;
+    height: 400px;
+    border-radius: 30px;
+    border: rgb(66, 6, 6) solid 1px;
+    margin: 20px 35px;
+    background-image: url(../img/crd.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    overflow: hidden;
+}
+.h{
+    width: 270px;
+    height: 400px;
+    border-radius: 30px;
+   border: rgb(66, 6, 6) solid 1px;
+    margin: 20px 35px;
+    background-image: url(../img/crd.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    overflow: hidden;
+}
+.i{
+    width: 270px;
+    height: 400px;
+    border-radius: 30px;
+border: rgb(66, 6, 6) solid 1px;
+    margin: 20px 35px;
+    background-image: url(../img/crd.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    overflow: hidden;
+}
+.j{
+    width: 270px;
+    height: 400px;
+    border-radius: 30px;
+border: rgb(66, 6, 6) solid 1px;
+    margin: 20px 35px;
+    background-image: url(../img/crd.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    overflow: hidden;
+}
+.cat{
+    align-items: center;
+   
+    text-align: center;
+    justify-content: center;
+    height: 150px;
+}
+.cat button{
+    padding: 20px 90px;
+    border: 2px solid  rgb(120, 15, 15);
+    border-radius: 6px;
+    background-color:   rgb(120, 15, 15);
+    margin: 10px 80px;
+    font-size: 20px;
+    transition: transform 2s, background-color 2s, border 2s, color 2s;
+}
+.cat button:hover{
+    background-color:   rgb(10, 9, 9);
+    border: 2px solid  rgb(120, 15, 15);
+    color: rgb(105, 104, 104);
+    transform: scale(1.1);
+
+}
+.footer{
+    width: 100%;
+
+    background-color:rgb(0, 0, 0) ;
+        display:flex;
+    flex-wrap: wrap;
+    
+    font-family:Corbel;
+     /* background-image: url(../img/hhhhhhhhh.jpg); */
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: rgb(188, 186, 186);
+}
+.write{
+    width: 60%;
+    display:flex;
+    flex-wrap: wrap;
+    align-items: ;
+    text-transform: uppercase;
+    margin-left: 10px;
+    margin-right: 0px;
+
+
+    
+}
+.write a{
+    margin: 25px 15px;
+    text-decoration: none;
+    color: rgb(197, 197, 197);
+    font-size: 13px;
+
+}
+.write a:hover{
+     text-decoration: underline;
+}
+.write h2{
+    color: rgb(120, 15, 15);
+}
+.acc{
+        margin: 35px 20px;
+
+}
+.find{
+        margin: 35px 20px;
+
+}
+.care{
+    margin: 35px 20px;
+}
+
+.su{
+    width: 35%;
+    margin-top: 35px;
+    margin-left: 0px;
+    margin-right: 15px;
+
+}
+.su h2{
+    text-transform: uppercase;
+    color: rgb(120, 15, 15);
+}
+.su p{
+    margin-top: 15px;
+}
+.su input{
+    margin-top: 40px;
+    border-radius: 25px;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 15px 60px ;
+    border: 2px rgb(72, 9, 9)solid;
+}
+.su button{
+    text-transform: uppercase;
+    background-color: rgb(120, 15, 15);
+    color: rgb(30, 9, 9);
+    margin-left: 15px;
+    padding: 15px 40px;
+    border-radius: 25px;
+    border: none;
+    transition: background-color 2s,border-radius 2s,color 2s;
+     box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.6);
+}
+.su button:hover{
+    background-color: rgba(255, 255, 255, 0.2);
+    color: rgb(179, 178, 178);
+}
